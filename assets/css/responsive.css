@@ -1,0 +1,119 @@
+@media (min-width: 320px) and (max-width: 600px){
+
+#banner .banner-text h1{
+  font-weight: 900;
+  font-size: 35px;
+}
+ #banner {
+    text-align: center;
+    padding: 100px 0;
+  }
+
+  #banner .banner-text {
+    text-align: center;
+  }
+
+
+  #banner .banner-img {
+    margin: 30px 0 0 -50px;
+    display: flex;
+    justify-content: center;
+  }
+
+  #banner .banner-img img {
+    width: 90%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  #services .card{
+    width: 440px;
+  }
+
+ #services .card svg{
+  margin:  -20px 0 0 180px;
+}
+
+
+   #about {
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  #about .about-text {
+    
+    text-align: center;
+     padding: 0 50px 0 50px;
+  }
+
+  #about .about-img {
+    padding: 30px 0 0 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  #about .about-img img {
+    width: 80%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  #about .about-text .media{
+    justify-content: center;
+  }
+
+
+  #education .card{
+    margin: 0 133px;
+  }
+  #education h2{
+    text-align: center;
+    
+  }
+  #education p{
+    margin: 0 30px;
+    padding: 0 0 30px 0;
+    text-align: center;
+  }
+   .contribution-wrapper img {
+    min-width: 600px;
+  }
+ .git-23 .git1{
+  display:none;
+}
+.git-23 .git2{
+  display: none;
+}
+ #profiles .row {
+    display: flex;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap !important;
+  }
+
+  #profiles .media,
+  #profiles .m-text {
+    width: 50% !important;
+    text-align: left !important;
+  }
+
+  #profiles .social-icons {
+    flex-direction: row !important;
+    justify-content: center;
+    gap: 40px !important;
+  }
+
+  #profiles .icon-box {
+    transform: scale(0.9);
+  }
+
+  #profiles .m-text h1 {
+    font-size: 35px;
+  }
+
+  #profiles .m-text p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+}
